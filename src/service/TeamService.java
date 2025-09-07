@@ -62,7 +62,56 @@ public class TeamService {
 			System.out.println(TeamRepository.getRCBteamDetails());
 			break;
 		}
-		//add 8 team
+		
+		case "CSK" : {
+			System.err.println("CSK team case executed");
+			System.out.println(TeamRepository.getCSKteamDetails());
+			break;
+		}
+		
+		case "DC" : {
+			System.err.println("DC team case executed");
+			System.out.println(TeamRepository.getDCteamDetails());
+			break;
+		}
+		
+		case "GT" : {
+			System.err.println("GT team case executed");
+			System.out.println(TeamRepository.getGTteamDetails());
+			break;
+		}
+		
+		case "KKR" : {
+			System.err.println("KKR team case executed");
+			System.out.println(TeamRepository.getKKRteamDetails());
+			break;
+		}
+		
+		case "LSG" : {
+			System.err.println("LSG team case executed");
+			System.out.println(TeamRepository.getLSGteamDetails());
+			break;
+		}
+		
+		case "PBKS" : {
+			System.err.println("PBKS team case executed");
+			System.out.println(TeamRepository.getPBKSteamDetails());
+			break;
+		}
+		
+		case "RR" : {
+			System.err.println("RR team case executed");
+			System.out.println(TeamRepository.getRRteamDetails());
+			break;
+		}
+		
+		case "SRH" : {
+			System.err.println("SRH team case executed");
+			System.out.println(TeamRepository.getSRHteamDetails());
+			break;
+		}
+		
+		
 		default:
 			throw new IllegalArgumentException("Unexpected value: " + shortName);
 		}
